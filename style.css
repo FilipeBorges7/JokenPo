@@ -3,7 +3,7 @@
 }
 
 body{
-    background-image: url("./assets/back.png");
+    background-image: url("./assets/background.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     height: 100vh;
@@ -46,6 +46,8 @@ button{
 #result{
     color: #1290e4;
     text-shadow: 1px 1px 2px #333;
+    
+    
 }
 
 #jogada img{
